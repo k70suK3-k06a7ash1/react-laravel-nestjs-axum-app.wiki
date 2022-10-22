@@ -9,7 +9,7 @@ sea-orm-cli migrate init
 
 Migrationの作成
 ```
-sea-orm-cli migrate generate
+sea-orm-cli migrate generate NAME_OF_MIGRATION
 ```
 
 Entityの作成.  
