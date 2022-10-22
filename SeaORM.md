@@ -18,4 +18,4 @@ Entityの作成.
 cargo new entity --lib
 ```
 
-Ref:https://www.sea-ql.org/SeaORM/docs/migration/running-migration/
+[Ref](https://www.sea-ql.org/SeaORM/docs/migration/running-migration/)
