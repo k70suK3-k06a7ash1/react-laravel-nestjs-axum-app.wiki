@@ -1,20 +1,25 @@
 # Command
-seaORMのインストール.  
+## SeaORM
+### Migration
+#### seaORMのインストール.  
 ```
 cargo install sea-orm-cli
 ```
-Migrationの初期化.  
+#### Migrationの初期化.  
 ```
 sea-orm-cli migrate init
 ```
 
-Migrationの作成
+#### Migrationファイルの作成
 ```
 sea-orm-cli migrate generate NAME_OF_MIGRATION
 ```
 * NAME_OF_MIGRATIONはアンダースコアで文字接続すること
 
-Entityの作成.  
+#### Migration の実行
+
+### Entity
+#### Entityの作成.  
 ```
 cargo new entity --lib
 ```
