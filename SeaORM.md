@@ -27,9 +27,19 @@ sea-orm-cli migrate down
 ```
 
 ### Entity
-#### Entityの作成.  
+#### Entity ディレクトリの作成.  
+* DB Schemaからテーブルを作成する場合は不要  
 ```
 cargo new entity --lib
+```
+
+#### dbから動的にEntityを抽出
+```
+cd root/
+
+sea-orm-cli generate entity \
+    -u {DATABASE_URI} \
+    -o src/entities
 ```
 
 [Ref](https://www.sea-ql.org/SeaORM/docs/migration/running-migration/)
