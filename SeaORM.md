@@ -11,6 +11,7 @@ Migrationの作成
 ```
 sea-orm-cli migrate generate NAME_OF_MIGRATION
 ```
+* NAME_OF_MIGRATIONはアンダースコアで文字接続すること
 
 Entityの作成.  
 ```
