@@ -17,6 +17,14 @@ sea-orm-cli migrate generate NAME_OF_MIGRATION
 * NAME_OF_MIGRATIONはアンダースコアで文字接続すること
 
 #### Migration の実行
+```
+sea-orm-cli migrate up
+```
+
+#### Migration のDrop
+```
+sea-orm-cli migrate down
+```
 
 ### Entity
 #### Entityの作成.  
