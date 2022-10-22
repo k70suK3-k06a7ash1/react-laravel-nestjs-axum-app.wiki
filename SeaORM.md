@@ -22,9 +22,9 @@ cargo new entity --lib
 [Ref](https://www.sea-ql.org/SeaORM/docs/migration/running-migration/)
 
 # Knowledge
-## Rootディレクトリの環境変数にDBへのアクセスURIを定義すると、SeaORMがそれを読み込んで、DBにアクセスしてくれる様子
+## DB Connection
+* Rootディレクトリの環境変数にDBへのアクセスURIを定義すると、SeaORMがそれを読み込んで、DBにアクセスしてくれる様子.  
 .env
 ```
 DATABASE_URL=postgresql://postgres:postgres@localhost:5432/postgres
-
 ```
