@@ -34,13 +34,13 @@ cargo new entity --lib
 ```
 
 #### dbから動的にEntityを抽出
+* 前提として、root/.envにDATABASE＿URLを定義すること
 ```
-cd root/
+cd src/entity
+sea-orm-cli generate entity -o .
+```
 
-sea-orm-cli generate entity \
-    -u {DATABASE_URI} \
-    -o src/entities
-```
+
 
 [Ref](https://www.sea-ql.org/SeaORM/docs/migration/running-migration/)
 
